@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.masterarukodeliya.chineseradicals",
+        "sha256_cert_fingerprints": ["4D:6E:84:36:C5:19:78:F0:55:C5:5E:42:55:74:2D:42:E7:43:EE:75:9F:57:5D:14:49:40:09:9C:4A:06:5D:30"]
+      }
+    }]
